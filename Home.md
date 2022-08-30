@@ -10,3 +10,12 @@ This explains the design of the application.
    b. http://127.0.0.1:5000/stubbenedge/quiz - To display the quiz
 
    c. http://127.0.0.1:5000/stubbenedge/check - To check if entered one is a correct answer
+
+
+Current status of the application:
+The application handles all the right test cases such as entering the right string irrespective of cases or wrong string.
+
+Further improvements:
+To include validation to accommodate only strings, not digits and special characters.
+
+
